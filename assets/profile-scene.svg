@@ -1,0 +1,27 @@
+<svg width="1200" height="1500" viewBox="0 0 1200 1500" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Abstract creative desk scene</title>
+  <desc id="desc">A warm abstract illustration of a desk, screen, notebook, and colorful project shapes.</desc>
+  <rect width="1200" height="1500" fill="#fffdf8"/>
+  <rect x="72" y="78" width="1056" height="1344" rx="48" fill="#f8f4ec" stroke="#ded7cb" stroke-width="6"/>
+  <path d="M104 327C252 229 420 222 608 304C796 386 898 314 1096 203V78H104V327Z" fill="#006d77"/>
+  <path d="M104 462C247 376 407 360 584 425C774 495 905 472 1096 363V203C898 314 796 386 608 304C420 222 252 229 104 327V462Z" fill="#d45d45"/>
+  <path d="M104 582C300 496 450 514 603 574C771 640 934 621 1096 528V363C905 472 774 495 584 425C407 360 247 376 104 462V582Z" fill="#f0a36f"/>
+  <rect x="194" y="450" width="812" height="552" rx="34" fill="#181b1f"/>
+  <rect x="241" y="497" width="718" height="458" rx="20" fill="#f5efe4"/>
+  <rect x="293" y="555" width="206" height="34" rx="17" fill="#006d77"/>
+  <rect x="293" y="626" width="563" height="24" rx="12" fill="#ded7cb"/>
+  <rect x="293" y="681" width="432" height="24" rx="12" fill="#ded7cb"/>
+  <rect x="293" y="759" width="160" height="160" rx="24" fill="#d45d45"/>
+  <rect x="492" y="759" width="160" height="160" rx="24" fill="#5c3b68"/>
+  <rect x="691" y="759" width="160" height="160" rx="24" fill="#c58a25"/>
+  <path d="M410 1157H790L836 1286H364L410 1157Z" fill="#181b1f"/>
+  <rect x="302" y="1282" width="596" height="56" rx="28" fill="#181b1f"/>
+  <circle cx="919" cy="1092" r="102" fill="#006d77"/>
+  <path d="M919 1018L984 1131H854L919 1018Z" fill="#fffdf8"/>
+  <rect x="154" y="1046" width="294" height="198" rx="28" fill="#fffdf8" stroke="#ded7cb" stroke-width="6"/>
+  <rect x="192" y="1092" width="174" height="18" rx="9" fill="#5c3b68"/>
+  <rect x="192" y="1142" width="214" height="18" rx="9" fill="#ded7cb"/>
+  <rect x="192" y="1190" width="148" height="18" rx="9" fill="#ded7cb"/>
+  <path d="M966 825C1046 825 1111 890 1111 970C1111 1050 1046 1115 966 1115" stroke="#d45d45" stroke-width="22" stroke-linecap="round"/>
+  <path d="M207 806C142 778 112 704 140 639C168 574 242 544 307 572" stroke="#006d77" stroke-width="22" stroke-linecap="round"/>
+</svg>
